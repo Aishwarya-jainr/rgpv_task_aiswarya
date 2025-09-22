@@ -1,0 +1,24 @@
+app:
+  name: "Your Name"
+  regNo: "REG12345"  # Change this to your actual registration number
+  email: "your.email@example.com"  # Change this to your actual email
+
+spring:
+  main:
+    web-application-type: none  # Disable web server since we only need CommandLineRunner
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;MODE=MySQL
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  h2:
+    console:
+      enabled: true
+
+logging:
+  level:
+    com.example.bfh: INFO
